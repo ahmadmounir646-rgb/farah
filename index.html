@@ -3,14 +3,16 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>خطوبة عبدالرحمن وسارة</title>
-<meta name="description" content="دعوة لحضور حفل خطوبة عبدالرحمن وسارة">
-<meta property="og:title" content="خطوبة عبدالرحمن وسارة">
+<title>خطوبة د. عبدالرحمن ود. سارة</title>
+<meta name="description" content="دعوة لحضور حفل خطوبة د. عبدالرحمن ود. سارة">
+<meta property="og:title" content="خطوبة د. عبدالرحمن ود. سارة">
 <meta property="og:description" content="يسعدنا حضوركم لمشاركتنا فرحتنا">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@400;700&family=Tajawal:wght@400;500;700&family=Cormorant+Garamond:ital,wght@1,500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@400;700&family=Amiri:wght@700&family=Tajawal:wght@400;500;700&family=Cormorant+Garamond:ital,wght@1,500&display=swap" rel="stylesheet">
 <style>
+@font-face{font-family:"Ruqaa";src:url("ArefRuqaa-Bold.ttf") format("truetype");font-weight:700;font-display:swap}
+@font-face{font-family:"Ruqaa";src:url("ArefRuqaa-Regular.ttf") format("truetype");font-weight:400;font-display:swap}
 /* VOICE: tender, warm, quiet — one lovely object.
    IDEA: a sealed invitation card in sugar paper with a blush-pink wax seal.
    PICTURE: the envelope on open, then a framed card with the names in Ruqaa script, petals drifting.
@@ -25,7 +27,8 @@
 html{scroll-behavior:smooth}
 body{margin:0;background:radial-gradient(120% 80% at 50% 0%,var(--pink2),var(--bg) 60%) fixed,var(--bg);color:var(--ink);font:17px/1.75 Tajawal,system-ui,sans-serif;overflow-x:clip;min-height:100vh}
 body.locked{overflow:hidden}
-.ruqaa{font-family:"Aref Ruqaa",serif}
+.ruqaa{font-family:"Ruqaa","Aref Ruqaa",serif}
+.naskh{font-family:Amiri,"Times New Roman",serif;font-weight:700}
 .en{font-family:"Cormorant Garamond",serif;font-style:italic;letter-spacing:.02em;direction:ltr;unicode-bidi:isolate}
 
 /* petals */
@@ -40,7 +43,7 @@ body.locked{overflow:hidden}
 .env:focus-visible{outline:3px solid var(--rose);outline-offset:6px}
 .env::before{content:"";position:absolute;inset:0;background:linear-gradient(to top left,transparent 49.6%,var(--line) 50%,transparent 50.4%),linear-gradient(to top right,transparent 49.6%,var(--line) 50%,transparent 50.4%);border-radius:8px}
 .flap{position:absolute;inset:0 0 auto;height:58%;background:linear-gradient(180deg,var(--pink),var(--pink2));clip-path:polygon(0 0,100% 0,50% 100%);transform-origin:top;transition:transform .8s ease;z-index:2}
-.seal{position:absolute;left:50%;top:58%;translate:-50% -50%;z-index:3;width:76px;height:76px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#d98196,#a84661 70%);color:#fff4f0;display:grid;place-items:center;font:700 22px/1 "Aref Ruqaa",serif;box-shadow:0 6px 14px rgb(120 40 60/.4),inset 0 0 0 4px rgb(255 255 255/.15);transition:opacity .4s,transform .4s}
+.seal{position:absolute;left:50%;top:58%;translate:-50% -50%;z-index:3;width:76px;height:76px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#d98196,#a84661 70%);color:#fff4f0;display:grid;place-items:center;font:700 22px/1 "Ruqaa","Aref Ruqaa",serif;box-shadow:0 6px 14px rgb(120 40 60/.4),inset 0 0 0 4px rgb(255 255 255/.15);transition:opacity .4s,transform .4s}
 .env.open .flap{transform:rotateX(180deg)}
 .env.open .seal{opacity:0;transform:scale(.6)}
 .gate-txt{text-align:center;margin-top:28px;color:var(--soft)}
@@ -54,14 +57,14 @@ main{position:relative;z-index:2;max-width:640px;margin:0 auto;padding:clamp(28p
 .card::before{content:"";position:absolute;inset:12px;border:1px solid var(--gold);border-radius:14px;opacity:.55;pointer-events:none}
 .tag{color:var(--soft);margin:0 0 6px}
 .label{display:inline-block;background:var(--pink2);color:var(--rose);padding:4px 18px;border-radius:99px;font-weight:700;font-size:15px}
-h1{margin:18px 0 4px;font:700 clamp(46px,12vw,76px)/1.15 "Aref Ruqaa",serif;color:var(--rose);text-wrap:balance}
+h1{margin:18px 0 4px;font:700 clamp(44px,11vw,72px)/1.35 Amiri,"Times New Roman",serif;color:var(--rose);text-wrap:balance}
 h1 .amp{display:block;font-size:.5em;color:var(--gold);line-height:1.2}
 .sub{font-size:22px;color:var(--soft);margin:0 0 18px}
 .flor{width:160px;height:24px;margin:8px auto 14px;display:block;color:var(--gold)}
 .lead{max-width:30em;margin:0 auto;font-size:18px}
 
 .sec{margin-top:26px;background:var(--paper);border:1px solid var(--line);border-radius:22px;padding:clamp(24px,5vw,40px);text-align:center}
-.sec h2{margin:0 0 14px;font:700 30px/1.3 "Aref Ruqaa",serif;color:var(--rose)}
+.sec h2{margin:0 0 14px;font:700 30px/1.3 "Ruqaa","Aref Ruqaa",serif;color:var(--rose)}
 .when{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;align-items:center}
 .when div{padding:6px 4px}
 .when .mid{border-inline:1px solid var(--line)}
@@ -89,13 +92,22 @@ label{font-size:14px;color:var(--soft)}
 input,textarea{width:100%;font:16px/1.6 Tajawal,sans-serif;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:12px 14px;resize:vertical}
 textarea{min-height:110px}
 .hint{font-size:14px;color:var(--soft);margin:2px 0 0;text-align:center}
-.closing{text-align:center;margin:36px auto 10px;font:400 26px/1.5 "Aref Ruqaa",serif;color:var(--rose)}
-.foot{text-align:center;color:var(--soft);font-size:14px}
+.wall{display:grid;gap:12px;margin-top:22px;text-align:start}
+.note{background:var(--pink2);border-radius:16px;padding:14px 16px;border:1px solid var(--line);animation:pop .5s ease}
+.note p{margin:0;white-space:pre-wrap;overflow-wrap:anywhere}
+.note b{display:block;color:var(--rose);font-size:15px;margin-top:6px}
+.note small{color:var(--soft);font-size:13px;font-weight:400;margin-inline-start:6px}
+.empty{color:var(--soft);text-align:center;font-size:15px}
+#send[disabled]{opacity:.6;cursor:wait}
+@keyframes pop{from{opacity:0;transform:translateY(8px)}}
+.closing{text-align:center;margin:36px auto 10px;font:400 26px/1.5 "Ruqaa","Aref Ruqaa",serif;color:var(--rose)}
+.foot{text-align:center;color:var(--soft);font-size:20px}
 
 #music{position:fixed;z-index:5;bottom:max(18px,env(safe-area-inset-bottom));left:18px;width:52px;height:52px;border-radius:50%;border:0;background:var(--rose);color:var(--paper);display:none;place-items:center;cursor:pointer;box-shadow:0 10px 24px -8px rgb(120 40 60/.6)}
 #music.on{display:grid}
 #music svg{width:22px;height:22px}
 #music.playing svg{animation:spin 4s linear infinite}
+#music.on:not(.playing){animation:pulse 1.6s ease-in-out infinite}
 @keyframes spin{to{transform:rotate(360deg)}}
 
 .rise{opacity:0;transform:translateY(18px);transition:opacity .8s ease,transform .8s ease}
@@ -123,13 +135,13 @@ textarea{min-height:110px}
   <article class="card rise">
     <p class="tag">بقلوبٍ يملؤها الحب والفرح</p>
     <span class="label">حفل خطوبة</span>
-    <h1>عبدالرحمن<span class="amp">&amp;</span>سارة</h1>
-    <p class="sub en">Abdelrahman &amp; Sara · Engagement</p>
+    <h1>د. عبدالرحمن<span class="amp">&amp;</span>د. سارة</h1>
+    <p class="sub en">Dr. Abdelrahman &amp; Dr. Sara · Engagement</p>
     <svg class="flor" viewBox="0 0 160 24" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true">
       <path d="M4 12h52M104 12h52"/><path d="M80 4c-6 0-10 4-10 8s4 8 10 8 10-4 10-8-4-8-10-8z" fill="var(--pink)"/>
       <path d="M58 12c4-6 8-6 10 0-2 6-6 6-10 0zM102 12c-4-6-8-6-10 0 2 6 6 6 10 0z"/>
     </svg>
-    <p class="lead">يتشرّف عبدالرحمن وسارة بدعوتكم لمشاركتهما فرحتهما، فحضوركم يكمّل جمال الليلة ويملؤها بهجة.</p>
+    <p class="lead">يتشرّف د. عبدالرحمن ود. سارة بدعوتكم لمشاركتهما فرحتهما، فحضوركم يكمّل جمال الليلة ويملؤها بهجة.</p>
   </article>
 
   <section class="sec rise" aria-labelledby="t-when">
@@ -166,24 +178,29 @@ textarea{min-height:110px}
     <p class="area">اكتبوا لنا كلمة حلوة أو دعوة تفضل معانا العمر كله</p>
     <form id="msgForm" novalidate>
       <label for="who">اسمك</label>
-      <input id="who" autocomplete="name" placeholder="مثلاً: خالتو منى">
+      <input id="who" autocomplete="name" maxlength="40" placeholder="مثلاً: خالتو منى">
       <label for="msg">رسالتك</label>
-      <textarea id="msg" placeholder="ربنا يتمم لكم على خير…"></textarea>
-      <a class="btn fill" id="send" target="_blank" rel="noopener">
+      <textarea id="msg" maxlength="500" placeholder="ربنا يتمم لكم على خير…"></textarea>
+      <button class="btn fill" id="send" type="submit">
         <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M2 21l21-9L2 3v7l15 2-15 2z"/></svg>
-        إرسال الرسالة عبر واتساب</a>
-      <p class="hint" id="hint">هتتفتح لك محادثة واتساب والرسالة مكتوبة جاهزة، اضغط إرسال من هناك.</p>
+        إرسال الرسالة</button>
+      <p class="hint" id="hint" aria-live="polite"></p>
     </form>
+    <div class="wall" id="wall" aria-live="polite"></div>
   </section>
 
   <p class="closing rise">وجودكم معنا هو أجمل هدية</p>
-  <p class="foot">عبدالرحمن &amp; سارة</p>
+  <p class="foot naskh">د. عبدالرحمن &amp; د. سارة</p>
 </main>
 
 <button id="music" aria-label="تشغيل/إيقاف الأغنية" title="أجمل فرحة · ماهر زين (بدون موسيقى)">
   <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M9 18V5l12-2v13" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>
 </button>
-<audio id="song" src="song.mp3" loop preload="auto"></audio>
+<audio id="song" loop preload="auto">
+  <source src="song.mp4" type="video/mp4">
+  <source src="song.m4a" type="audio/mp4">
+  <source src="song.mp3" type="audio/mpeg">
+</audio>
 
 <script>
 {
@@ -192,8 +209,9 @@ const CONFIG = {
   date: "2026-12-04T19:00:00+02:00", // تاريخ ووقت الحفلة (توقيت مصر)
   venue: "بيت العروسة",
   area: "المنصورة",
-  lat: null, lng: null,               // إحداثيات المكان لو متاحة، وإلا يتم البحث بالاسم
-  whatsapp: ""                        // رقم واتساب لاستقبال الرسائل بصيغة دولية مثل 201012345678
+  lat: 31.035529, lng: 31.359333,     // إحداثيات المكان
+  mapLink: "", // سيبه فاضي: الزرار بيستخدم الإحداثيات اللي فوق
+  messagesApi: "https://script.google.com/macros/s/AKfycbwxAn0bkHQSisKYFsUs4PmFQ_MCKEpuruRZBPWj5SzRyyb4KQSXsdvvmudg_ukJya4G/exec"                   // لينك Google Apps Script (Web app URL) لحفظ رسائل الضيوف
 };
 /* =================================== */
 
@@ -211,7 +229,7 @@ $("venue").textContent = CONFIG.venue;
 $("area").textContent = CONFIG.area;
 const q = encodeURIComponent(CONFIG.venue + " " + CONFIG.area);
 const hasLL = CONFIG.lat != null && CONFIG.lng != null;
-$("gmap").href = hasLL ? `https://www.google.com/maps/search/?api=1&query=${CONFIG.lat},${CONFIG.lng}` : `https://www.google.com/maps/search/?api=1&query=${q}`;
+$("gmap").href = CONFIG.mapLink ? CONFIG.mapLink : hasLL ? `https://www.google.com/maps/search/?api=1&query=${CONFIG.lat},${CONFIG.lng}` : `https://www.google.com/maps/search/?api=1&query=${q}`;
 $("amap").href = hasLL ? `https://maps.apple.com/?ll=${CONFIG.lat},${CONFIG.lng}&q=${q}` : `https://maps.apple.com/?q=${q}`;
 
 function tick(){
@@ -225,15 +243,51 @@ function tick(){
 }
 tick(); setInterval(tick, 1000);
 
-function updateSend(){
-  const who = $("who").value.trim(), msg = $("msg").value.trim();
-  const text = `رسالة لعبدالرحمن وسارة 💗\n\n${msg || "ألف مبروك! ربنا يتمم لكم على خير"}${who ? "\n\n— " + who : ""}`;
-  $("send").href = `https://wa.me/${CONFIG.whatsapp.replace(/\D/g,"")}?text=${encodeURIComponent(text)}`;
+/* guest messages */
+const wall = $("wall"), hint = $("hint"), sendBtn = $("send");
+const ago = t => {
+  const m = Math.round((Date.now() - t) / 60000);
+  if (m < 1) return "دلوقتي";
+  if (m < 60) return "من " + ar(m) + " دقيقة";
+  const h = Math.round(m / 60); if (h < 24) return "من " + ar(h) + " ساعة";
+  return new Date(t).toLocaleDateString("ar-EG", {day:"numeric", month:"long"});
+};
+function note(m){
+  const d = document.createElement("div"); d.className = "note";
+  const p = document.createElement("p"); p.textContent = m.msg;
+  const b = document.createElement("b"); b.textContent = "— " + (m.name || "ضيف");
+  const sm = document.createElement("small"); sm.textContent = m.t ? ago(m.t) : "";
+  b.appendChild(sm); d.append(p, b); return d;
 }
-$("who").addEventListener("input", updateSend);
-$("msg").addEventListener("input", updateSend);
-$("msgForm").addEventListener("submit", e => e.preventDefault());
-updateSend();
+function render(list){
+  wall.replaceChildren();
+  if (!list.length){ const e = document.createElement("p"); e.className = "empty"; e.textContent = "كونوا أول من يكتب لنا ♡"; wall.appendChild(e); return; }
+  list.forEach(m => wall.appendChild(note(m)));
+}
+async function loadMessages(){
+  if (!CONFIG.messagesApi){ render([]); return; }
+  try{
+    const r = await fetch(CONFIG.messagesApi + "?t=" + Date.now());
+    const data = await r.json();
+    render(Array.isArray(data) ? data : []);
+  }catch(e){ console.warn("messages:", e); }
+}
+$("msgForm").addEventListener("submit", async e => {
+  e.preventDefault();
+  const name = $("who").value.trim().slice(0, 40), msg = $("msg").value.trim().slice(0, 500);
+  if (!msg){ hint.textContent = "اكتب رسالتك الأول ♡"; $("msg").focus(); return; }
+  if (!CONFIG.messagesApi){ hint.textContent = "خدمة الرسائل لسه ما اتفعلتش."; return; }
+  sendBtn.disabled = true; hint.textContent = "بنبعت رسالتك…";
+  try{
+    await fetch(CONFIG.messagesApi, {method:"POST", headers:{"Content-Type":"text/plain;charset=utf-8"}, body: JSON.stringify({name, msg})});
+    const first = wall.querySelector(".empty"); if (first) first.remove();
+    wall.prepend(note({name, msg, t: Date.now()}));
+    $("msg").value = ""; hint.textContent = "وصلت رسالتك، شكرًا ليك ♡";
+    setTimeout(loadMessages, 2500);
+  }catch(err){ hint.textContent = "حصلت مشكلة في الإرسال، جرّب تاني."; console.warn(err); }
+  sendBtn.disabled = false;
+});
+loadMessages();
 
 /* petals */
 const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
@@ -257,11 +311,10 @@ document.querySelectorAll(".rise").forEach(el => io.observe(el));
 
 /* music */
 const song = $("song"), mbtn = $("music");
-let songOk = true;
-song.addEventListener("error", () => { songOk = false; mbtn.classList.remove("on"); });
-song.addEventListener("playing", () => mbtn.classList.add("on", "playing"));
+const playSong = () => { song.muted = false; song.volume = 0.8; return song.play().catch(err => console.warn("song:", err)); };
+song.addEventListener("playing", () => mbtn.classList.add("playing"));
 song.addEventListener("pause", () => mbtn.classList.remove("playing"));
-mbtn.addEventListener("click", () => { song.paused ? song.play().catch(()=>{}) : song.pause(); });
+mbtn.addEventListener("click", () => { song.paused ? playSong() : song.pause(); });
 
 /* open envelope */
 let opened = false;
@@ -269,10 +322,8 @@ $("env").addEventListener("click", () => {
   if (opened) return; opened = true;
   $("env").classList.remove("pulse");
   $("env").classList.add("open");
-  if (songOk){
-    song.volume = 0.8;
-    song.play().catch(() => {});
-  }
+  playSong();
+  mbtn.classList.add("on");
   setTimeout(() => { $("gate").classList.add("gone"); document.body.classList.remove("locked"); }, reduce ? 0 : 900);
 });
 }
