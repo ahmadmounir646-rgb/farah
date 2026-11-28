@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>خطوبة عبدالرحمن وسارة</title>
+<meta name="description" content="دعوة لحضور حفل خطوبة عبدالرحمن وسارة">
+<meta property="og:title" content="خطوبة عبدالرحمن وسارة">
+<meta property="og:description" content="يسعدنا حضوركم لمشاركتنا فرحتنا">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@400;700&family=Tajawal:wght@400;500;700&family=Cormorant+Garamond:ital,wght@1,500&display=swap" rel="stylesheet">
+<style>
+/* VOICE: tender, warm, quiet — one lovely object.
+   IDEA: a sealed invitation card in sugar paper with a blush-pink wax seal.
+   PICTURE: the envelope on open, then a framed card with the names in Ruqaa script, petals drifting.
+   COLOUR/TYPE: sugar #f7eedf dominant, baby pink #f3c4cf support, deep rose #b4566f accent; Aref Ruqaa + Tajawal.
+   LAYOUT: one centred column, card first, then date, place, messages. */
+:root{color-scheme:light;
+--bg:light-dark(#f7eedf,#2a1c20);--paper:light-dark(#fffaf2,#36252a);--pink:light-dark(#f3c4cf,#7d4656);
+--pink2:light-dark(#fbe3e8,#4a2f37);--rose:light-dark(#b4566f,#f0a9bb);--ink:light-dark(#4a3236,#f6e9e2);
+--soft:light-dark(#8a6a6e,#c9adab);--gold:light-dark(#c9a46b,#d9b98a);--line:light-dark(#ecd3c9,#5a3d44)}
+:root,:root[data-theme=light],:root[data-theme=dark]{color-scheme:light}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:radial-gradient(120% 80% at 50% 0%,var(--pink2),var(--bg) 60%) fixed,var(--bg);color:var(--ink);font:17px/1.75 Tajawal,system-ui,sans-serif;overflow-x:clip;min-height:100vh}
+body.locked{overflow:hidden}
+.ruqaa{font-family:"Aref Ruqaa",serif}
+.en{font-family:"Cormorant Garamond",serif;font-style:italic;letter-spacing:.02em;direction:ltr;unicode-bidi:isolate}
+
+/* petals */
+#petals{position:fixed;inset:0;pointer-events:none;z-index:1;overflow:hidden}
+.petal{position:absolute;top:-30px;width:14px;height:12px;background:var(--pink);border-radius:80% 0 80% 0;opacity:.75;animation:fall linear infinite}
+@keyframes fall{to{transform:translate(var(--dx),110vh) rotate(540deg)}}
+
+/* envelope */
+#gate{position:fixed;inset:0;z-index:10;display:grid;place-items:center;background:var(--bg);transition:opacity .9s ease,visibility .9s;padding:24px}
+#gate.gone{opacity:0;visibility:hidden}
+.env{position:relative;width:min(340px,84vw);aspect-ratio:1.45;background:linear-gradient(160deg,var(--paper),var(--pink2));border-radius:8px;box-shadow:0 30px 60px -25px rgb(120 60 70/.45),0 0 0 1px var(--line);perspective:900px;cursor:pointer;border:0;padding:0;color:inherit;font:inherit;display:block}
+.env:focus-visible{outline:3px solid var(--rose);outline-offset:6px}
+.env::before{content:"";position:absolute;inset:0;background:linear-gradient(to top left,transparent 49.6%,var(--line) 50%,transparent 50.4%),linear-gradient(to top right,transparent 49.6%,var(--line) 50%,transparent 50.4%);border-radius:8px}
+.flap{position:absolute;inset:0 0 auto;height:58%;background:linear-gradient(180deg,var(--pink),var(--pink2));clip-path:polygon(0 0,100% 0,50% 100%);transform-origin:top;transition:transform .8s ease;z-index:2}
+.seal{position:absolute;left:50%;top:58%;translate:-50% -50%;z-index:3;width:76px;height:76px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#d98196,#a84661 70%);color:#fff4f0;display:grid;place-items:center;font:700 22px/1 "Aref Ruqaa",serif;box-shadow:0 6px 14px rgb(120 40 60/.4),inset 0 0 0 4px rgb(255 255 255/.15);transition:opacity .4s,transform .4s}
+.env.open .flap{transform:rotateX(180deg)}
+.env.open .seal{opacity:0;transform:scale(.6)}
+.gate-txt{text-align:center;margin-top:28px;color:var(--soft)}
+.gate-txt b{display:block;color:var(--rose);font-size:20px;font-weight:700}
+.pulse{animation:pulse 2.2s ease-in-out infinite}
+@keyframes pulse{50%{transform:translateY(-6px)}}
+
+/* page */
+main{position:relative;z-index:2;max-width:640px;margin:0 auto;padding:clamp(28px,6vw,64px) 16px 40px}
+.card{position:relative;background:var(--paper);border-radius:22px;padding:clamp(36px,7vw,64px) clamp(20px,6vw,52px);text-align:center;box-shadow:0 30px 70px -40px rgb(120 60 70/.5);border:1px solid var(--line)}
+.card::before{content:"";position:absolute;inset:12px;border:1px solid var(--gold);border-radius:14px;opacity:.55;pointer-events:none}
+.tag{color:var(--soft);margin:0 0 6px}
+.label{display:inline-block;background:var(--pink2);color:var(--rose);padding:4px 18px;border-radius:99px;font-weight:700;font-size:15px}
+h1{margin:18px 0 4px;font:700 clamp(46px,12vw,76px)/1.15 "Aref Ruqaa",serif;color:var(--rose);text-wrap:balance}
+h1 .amp{display:block;font-size:.5em;color:var(--gold);line-height:1.2}
+.sub{font-size:22px;color:var(--soft);margin:0 0 18px}
+.flor{width:160px;height:24px;margin:8px auto 14px;display:block;color:var(--gold)}
+.lead{max-width:30em;margin:0 auto;font-size:18px}
+
+.sec{margin-top:26px;background:var(--paper);border:1px solid var(--line);border-radius:22px;padding:clamp(24px,5vw,40px);text-align:center}
+.sec h2{margin:0 0 14px;font:700 30px/1.3 "Aref Ruqaa",serif;color:var(--rose)}
+.when{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;align-items:center}
+.when div{padding:6px 4px}
+.when .mid{border-inline:1px solid var(--line)}
+.when small{display:block;color:var(--soft);font-size:14px}
+.when strong{display:block;font-size:20px}
+.big{font:700 clamp(34px,9vw,46px)/1.1 Tajawal,sans-serif;color:var(--rose)}
+.date-en{margin-top:10px;color:var(--soft);font-size:18px}
+.cd{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin-top:22px}
+.cd div{background:var(--pink2);border-radius:14px;padding:12px 4px}
+.cd b{display:block;font-size:clamp(24px,7vw,32px);line-height:1.1;color:var(--rose);font-variant-numeric:tabular-nums}
+.cd span{font-size:13px;color:var(--soft)}
+.done{margin-top:18px;color:var(--rose);font-weight:700;font-size:20px}
+
+.place{font-size:24px;font-weight:700;margin:0}
+.area{color:var(--soft);margin:2px 0 18px}
+.btns{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:10px 22px;border-radius:99px;border:1px solid var(--rose);color:var(--rose);background:transparent;text-decoration:none;font:700 16px Tajawal,sans-serif;cursor:pointer;transition:background .2s,color .2s}
+.btn:hover,.btn.fill{background:var(--rose);color:var(--paper)}
+.btn.fill:hover{filter:brightness(1.08)}
+.btn:focus-visible,textarea:focus-visible,input:focus-visible{outline:3px solid var(--pink);outline-offset:2px}
+.btn svg{width:18px;height:18px}
+
+form{display:grid;gap:10px;text-align:start}
+label{font-size:14px;color:var(--soft)}
+input,textarea{width:100%;font:16px/1.6 Tajawal,sans-serif;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:12px 14px;resize:vertical}
+textarea{min-height:110px}
+.hint{font-size:14px;color:var(--soft);margin:2px 0 0;text-align:center}
+.closing{text-align:center;margin:36px auto 10px;font:400 26px/1.5 "Aref Ruqaa",serif;color:var(--rose)}
+.foot{text-align:center;color:var(--soft);font-size:14px}
+
+#music{position:fixed;z-index:5;bottom:max(18px,env(safe-area-inset-bottom));left:18px;width:52px;height:52px;border-radius:50%;border:0;background:var(--rose);color:var(--paper);display:none;place-items:center;cursor:pointer;box-shadow:0 10px 24px -8px rgb(120 40 60/.6)}
+#music.on{display:grid}
+#music svg{width:22px;height:22px}
+#music.playing svg{animation:spin 4s linear infinite}
+#music.on:not(.playing){animation:pulse 1.6s ease-in-out infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+
+.rise{opacity:0;transform:translateY(18px);transition:opacity .8s ease,transform .8s ease}
+.rise.in{opacity:1;transform:none}
+@media(max-width:420px){.when strong{font-size:17px}.cd span{font-size:12px}}
+@media(prefers-reduced-motion:reduce){.petal,.pulse,#music.playing svg{animation:none}.rise{opacity:1;transform:none;transition:none}#petals{display:none}.flap,#gate{transition:none}}
+</style>
+</head>
+<body class="locked">
+
+<div id="petals" aria-hidden="true"></div>
+
+<!-- شاشة الظرف -->
+<div id="gate">
+  <div>
+    <button class="env pulse" id="env" aria-label="افتح الدعوة">
+      <span class="flap"></span>
+      <span class="seal">ع&nbsp;س</span>
+    </button>
+    <p class="gate-txt"><b>اضغط لفتح الدعوة</b><span class="en">Tap to open</span></p>
+  </div>
+</div>
+
+<main>
+  <article class="card rise">
+    <p class="tag">بقلوبٍ يملؤها الحب والفرح</p>
+    <span class="label">حفل خطوبة</span>
+    <h1>عبدالرحمن<span class="amp">&amp;</span>سارة</h1>
+    <p class="sub en">Abdelrahman &amp; Sara · Engagement</p>
+    <svg class="flor" viewBox="0 0 160 24" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true">
+      <path d="M4 12h52M104 12h52"/><path d="M80 4c-6 0-10 4-10 8s4 8 10 8 10-4 10-8-4-8-10-8z" fill="var(--pink)"/>
+      <path d="M58 12c4-6 8-6 10 0-2 6-6 6-10 0zM102 12c-4-6-8-6-10 0 2 6 6 6 10 0z"/>
+    </svg>
+    <p class="lead">يتشرّف عبدالرحمن وسارة بدعوتكم لمشاركتهما فرحتهما، فحضوركم يكمّل جمال الليلة ويملؤها بهجة.</p>
+  </article>
+
+  <section class="sec rise" aria-labelledby="t-when">
+    <h2 id="t-when">موعدنا</h2>
+    <div class="when">
+      <div><small>اليوم</small><strong id="dayName"></strong></div>
+      <div class="mid"><small>التاريخ</small><span class="big" id="dayNum"></span><small id="monthName"></small></div>
+      <div><small>الساعة</small><strong id="timeAr"></strong></div>
+    </div>
+    <p class="date-en en" id="dateEn"></p>
+    <div class="cd" id="cd" aria-live="polite">
+      <div><b id="cdD">٠</b><span>يوم</span></div>
+      <div><b id="cdH">٠</b><span>ساعة</span></div>
+      <div><b id="cdM">٠</b><span>دقيقة</span></div>
+      <div><b id="cdS">٠</b><span>ثانية</span></div>
+    </div>
+    <p class="done" id="done" hidden>اليوم يوم الفرح ♡</p>
+  </section>
+
+  <section class="sec rise" aria-labelledby="t-where">
+    <h2 id="t-where">المكان</h2>
+    <p class="place" id="venue"></p>
+    <p class="area" id="area"></p>
+    <div class="btns">
+      <a class="btn fill" id="gmap" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
+        افتح في خرائط جوجل</a>
+      <a class="btn" id="amap" target="_blank" rel="noopener">Apple Maps</a>
+    </div>
+  </section>
+
+  <section class="sec rise" aria-labelledby="t-msg">
+    <h2 id="t-msg">رسائلكم لنا</h2>
+    <p class="area">اكتبوا لنا كلمة حلوة أو دعوة تفضل معانا العمر كله</p>
+    <form id="msgForm" novalidate>
+      <label for="who">اسمك</label>
+      <input id="who" autocomplete="name" placeholder="مثلاً: خالتو منى">
+      <label for="msg">رسالتك</label>
+      <textarea id="msg" placeholder="ربنا يتمم لكم على خير…"></textarea>
+      <a class="btn fill" id="send" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M2 21l21-9L2 3v7l15 2-15 2z"/></svg>
+        إرسال الرسالة عبر واتساب</a>
+      <p class="hint" id="hint">هتتفتح لك محادثة واتساب والرسالة مكتوبة جاهزة، اضغط إرسال من هناك.</p>
+    </form>
+  </section>
+
+  <p class="closing rise">وجودكم معنا هو أجمل هدية</p>
+  <p class="foot">عبدالرحمن &amp; سارة</p>
+</main>
+
+<button id="music" aria-label="تشغيل/إيقاف الأغنية" title="أجمل فرحة · ماهر زين (بدون موسيقى)">
+  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M9 18V5l12-2v13" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>
+</button>
+<audio id="song" src="song.mp3?v=2" loop preload="auto"></audio>
+
+<script>
+{
+/* ======== عدّل البيانات هنا ======== */
+const CONFIG = {
+  date: "2026-12-04T19:00:00+02:00", // تاريخ ووقت الحفلة (توقيت مصر)
+  venue: "بيت العروسة",
+  area: "المنصورة",
+  lat: null, lng: null,               // إحداثيات المكان لو متاحة، وإلا يتم البحث بالاسم
+  whatsapp: ""                        // رقم واتساب لاستقبال الرسائل بصيغة دولية مثل 201012345678
+};
+/* =================================== */
+
+const $ = id => document.getElementById(id);
+const when = new Date(CONFIG.date);
+const ar = n => Number(n).toLocaleString("ar-EG");
+
+$("dayName").textContent = when.toLocaleDateString("ar-EG",{weekday:"long",timeZone:"Africa/Cairo"});
+$("dayNum").textContent = when.toLocaleDateString("ar-EG",{day:"numeric",timeZone:"Africa/Cairo"});
+$("monthName").textContent = when.toLocaleDateString("ar-EG",{month:"long",year:"numeric",timeZone:"Africa/Cairo"});
+$("timeAr").textContent = when.toLocaleTimeString("ar-EG",{hour:"numeric",minute:"2-digit",timeZone:"Africa/Cairo"});
+$("dateEn").textContent = when.toLocaleDateString("en-GB",{weekday:"long",day:"numeric",month:"long",year:"numeric",timeZone:"Africa/Cairo"}) + " · " + when.toLocaleTimeString("en-US",{hour:"numeric",minute:"2-digit",timeZone:"Africa/Cairo"});
+
+$("venue").textContent = CONFIG.venue;
+$("area").textContent = CONFIG.area;
+const q = encodeURIComponent(CONFIG.venue + " " + CONFIG.area);
+const hasLL = CONFIG.lat != null && CONFIG.lng != null;
+$("gmap").href = hasLL ? `https://www.google.com/maps/search/?api=1&query=${CONFIG.lat},${CONFIG.lng}` : `https://www.google.com/maps/search/?api=1&query=${q}`;
+$("amap").href = hasLL ? `https://maps.apple.com/?ll=${CONFIG.lat},${CONFIG.lng}&q=${q}` : `https://maps.apple.com/?q=${q}`;
+
+function tick(){
+  let s = Math.floor((when - Date.now())/1000);
+  if (s <= 0){ $("cd").hidden = true; $("done").hidden = false; return; }
+  const d = Math.floor(s/86400); s %= 86400;
+  const h = Math.floor(s/3600); s %= 3600;
+  const m = Math.floor(s/60); s %= 60;
+  $("cdD").textContent = ar(d); $("cdH").textContent = ar(h);
+  $("cdM").textContent = ar(m); $("cdS").textContent = ar(s);
+}
+tick(); setInterval(tick, 1000);
+
+function updateSend(){
+  const who = $("who").value.trim(), msg = $("msg").value.trim();
+  const text = `رسالة لعبدالرحمن وسارة 💗\n\n${msg || "ألف مبروك! ربنا يتمم لكم على خير"}${who ? "\n\n— " + who : ""}`;
+  $("send").href = `https://wa.me/${CONFIG.whatsapp.replace(/\D/g,"")}?text=${encodeURIComponent(text)}`;
+}
+$("who").addEventListener("input", updateSend);
+$("msg").addEventListener("input", updateSend);
+$("msgForm").addEventListener("submit", e => e.preventDefault());
+updateSend();
+
+/* petals */
+const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
+if (!reduce){
+  const box = $("petals");
+  for (let i = 0; i < 18; i++){
+    const p = document.createElement("i");
+    p.className = "petal";
+    p.style.left = Math.random()*100 + "%";
+    p.style.setProperty("--dx", (Math.random()*160 - 80) + "px");
+    p.style.animationDuration = (9 + Math.random()*9) + "s";
+    p.style.animationDelay = (-Math.random()*16) + "s";
+    p.style.scale = (0.6 + Math.random()*0.8).toFixed(2);
+    box.appendChild(p);
+  }
+}
+
+/* reveal on scroll */
+const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting){ e.target.classList.add("in"); io.unobserve(e.target); } }), {threshold:.15});
+document.querySelectorAll(".rise").forEach(el => io.observe(el));
+
+/* music */
+const song = $("song"), mbtn = $("music");
+const playSong = () => { song.muted = false; song.volume = 0.8; return song.play().catch(err => console.warn("song:", err)); };
+song.addEventListener("playing", () => mbtn.classList.add("playing"));
+song.addEventListener("pause", () => mbtn.classList.remove("playing"));
+mbtn.addEventListener("click", () => { song.paused ? playSong() : song.pause(); });
+
+/* open envelope */
+let opened = false;
+$("env").addEventListener("click", () => {
+  if (opened) return; opened = true;
+  $("env").classList.remove("pulse");
+  $("env").classList.add("open");
+  if (song.error) song.load();
+  playSong();
+  mbtn.classList.add("on");
+  setTimeout(() => { $("gate").classList.add("gone"); document.body.classList.remove("locked"); }, reduce ? 0 : 900);
+});
+}
+</script>
+</body>
+</html>
