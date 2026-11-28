@@ -16,11 +16,11 @@
    PICTURE: the envelope on open, then a framed card with the names in Ruqaa script, petals drifting.
    COLOUR/TYPE: sugar #f7eedf dominant, baby pink #f3c4cf support, deep rose #b4566f accent; Aref Ruqaa + Tajawal.
    LAYOUT: one centred column, card first, then date, place, messages. */
-:root{color-scheme:light dark;
+:root{color-scheme:light;
 --bg:light-dark(#f7eedf,#2a1c20);--paper:light-dark(#fffaf2,#36252a);--pink:light-dark(#f3c4cf,#7d4656);
 --pink2:light-dark(#fbe3e8,#4a2f37);--rose:light-dark(#b4566f,#f0a9bb);--ink:light-dark(#4a3236,#f6e9e2);
 --soft:light-dark(#8a6a6e,#c9adab);--gold:light-dark(#c9a46b,#d9b98a);--line:light-dark(#ecd3c9,#5a3d44)}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+:root,:root[data-theme=light],:root[data-theme=dark]{color-scheme:light}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth}
 body{margin:0;background:radial-gradient(120% 80% at 50% 0%,var(--pink2),var(--bg) 60%) fixed,var(--bg);color:var(--ink);font:17px/1.75 Tajawal,system-ui,sans-serif;overflow-x:clip;min-height:100vh}
@@ -259,7 +259,7 @@ document.querySelectorAll(".rise").forEach(el => io.observe(el));
 const song = $("song"), mbtn = $("music");
 let songOk = true;
 song.addEventListener("error", () => { songOk = false; mbtn.classList.remove("on"); });
-song.addEventListener("play", () => mbtn.classList.add("playing"));
+song.addEventListener("playing", () => mbtn.classList.add("on", "playing"));
 song.addEventListener("pause", () => mbtn.classList.remove("playing"));
 mbtn.addEventListener("click", () => { song.paused ? song.play().catch(()=>{}) : song.pause(); });
 
@@ -271,7 +271,7 @@ $("env").addEventListener("click", () => {
   $("env").classList.add("open");
   if (songOk){
     song.volume = 0.8;
-    song.play().then(() => mbtn.classList.add("on")).catch(() => { if (songOk) mbtn.classList.add("on"); });
+    song.play().catch(() => {});
   }
   setTimeout(() => { $("gate").classList.add("gone"); document.body.classList.remove("locked"); }, reduce ? 0 : 900);
 });
